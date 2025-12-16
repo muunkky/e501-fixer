@@ -1,0 +1,30 @@
+# Pre-commit hooks for e501-fixer
+# Use in .pre-commit-config.yaml:
+#
+# - repo: https://github.com/muunkky/e501-fixer
+#   rev: v0.1.0
+#   hooks:
+#     - id: e501-fix        # Automatically fixes E501 violations
+#     - id: e501-check      # Reports E501 violations without fixing
+
+- id: e501-fix
+  name: e501-fixer (fix mode)
+  entry: e501-fixer fix
+  language: python
+  types: [python]
+  stages: [manual]
+  description: >-
+    Automatically fix E501 (line too long) violations by wrapping long string
+    literals using Python's implicit string concatenation. This hook runs in
+    'fix' mode and modifies files in place.
+
+- id: e501-check
+  name: e501-fixer (check mode)
+  entry: e501-fixer check
+  language: python
+  types: [python]
+  stages: [manual]
+  description: >-
+    Check for E501 (line too long) violations without modifying files. Use this
+    in CI/CD pipelines to enforce PEP 8 line length compliance. Exits with code 1
+    if violations are found.

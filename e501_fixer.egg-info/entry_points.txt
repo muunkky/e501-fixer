@@ -1,0 +1,2 @@
+[console_scripts]
+e501-fixer = e501_fixer.cli:cli
