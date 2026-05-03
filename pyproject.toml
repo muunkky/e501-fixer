@@ -5,7 +5,7 @@ description = "Automatic string literal wrapping for PEP 8 E501 compliance"
 readme = "README.md"
 license = {text = "MIT"}
 authors = [
-    {name = "Cameron", email = "cameron@example.com"}
+    {name = "Cameron Rout", email = "cameronrout@gmail.com"}
 ]
 keywords = [
     "pep8",
